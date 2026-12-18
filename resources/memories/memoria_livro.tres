@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="MemoryData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/memory_data.gd" id="1_memory"]
+
+[resource]
+script = ExtResource("1_memory")
+id = "memoria_livro"
+title = "Margens do Livro"
+hint = "Pedido especial da Fase 2"
+music = "memoria_pad"
+finale = false
+frames = Array[Dictionary]([
+{"art": "shop", "tint": Color(0.4, 1.0, 0.4, 1), "text": "O professor guarda um velho livro de Poções. As margens estão cheias de rabiscos.", "hold": 3.4, "zoom": [1.0, 1.12], "pan": [Vector2(0, 0), Vector2(0.5, 0.1)]},
+{"art": "book", "open": false, "trans": "flash", "text": "Há muitos anos, um garoto de cabelos escuros o abriu pela primeira vez.", "hold": 3.4, "zoom": [1.0, 1.08], "grade": Color(1.06, 0.98, 0.94, 1), "sfx": [[0.3, "mem_page", -6]]},
+{"art": "book", "open": true, "text": "Ele não se contentava em seguir a receita. Corrigia, riscava, reinventava, margem por margem.", "hold": 5.0, "zoom": [1.0, 1.14], "pan": [Vector2(-0.1, 0), Vector2(0.15, 0.1)], "grade": Color(1.06, 0.98, 0.94, 1), "sfx": [[0.7, "mem_page", -4], [2.0, "mem_quill", -6]]},
+{"art": "book", "open": true, "full": true, "inscription": true, "t0": 2.0, "trans": "cut", "text": "Ideias mais seguras. Traços mais elegantes. Uma assinatura que ninguém ainda conhecia.", "hold": 4.8, "zoom": [1.1, 1.3], "pan": [Vector2(-0.3, 0), Vector2(-0.4, -0.1)], "grade": Color(1.06, 0.98, 0.94, 1), "sfx": [[0.6, "mem_quill", -6], [4.0, "mem_chime", -8]]},
+{"art": "shop", "tint": Color(0.4, 1.0, 0.4, 1), "text": "Algumas ideias brilhantes nunca saem das margens. Mas continuam vivas, nas mãos de quem aprende.", "hold": 4.6, "zoom": [1.1, 1.3], "pan": [Vector2(0.4, 0.1), Vector2(0.6, 0.0)]}
+])

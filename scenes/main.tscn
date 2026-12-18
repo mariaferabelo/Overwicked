@@ -1,0 +1,201 @@
+[gd_scene format=3 uid="uid://q0qk1gs2d8xa"]
+
+[ext_resource type="PackedScene" uid="uid://bnujayut11gxk" path="res://scenes/player/player.tscn" id="r1"]
+[ext_resource type="PackedScene" path="res://scenes/world/walls.tscn" id="r2"]
+[ext_resource type="PackedScene" uid="uid://cx2swih6i746k" path="res://scenes/ui/game_ui.tscn" id="r3"]
+[ext_resource type="PackedScene" path="res://scenes/stations/crate.tscn" id="r4"]
+[ext_resource type="PackedScene" path="res://scenes/stations/process_station.tscn" id="r5"]
+[ext_resource type="PackedScene" path="res://scenes/stations/cauldron_station.tscn" id="r6"]
+[ext_resource type="PackedScene" path="res://scenes/stations/counter_station.tscn" id="r7"]
+[ext_resource type="PackedScene" path="res://scenes/stations/trash_station.tscn" id="r8"]
+[ext_resource type="PackedScene" path="res://scenes/managers/game_manager.tscn" id="r9"]
+[ext_resource type="Script" uid="uid://c2c7jjrpjntof" path="res://scripts/stations/customer_manager.gd" id="r10"]
+[ext_resource type="Script" uid="uid://dmryrie4jiudw" path="res://scripts/world/torch.gd" id="r11"]
+[ext_resource type="Resource" uid="uid://bwjnrphra5d4g" path="res://resources/levels/level_01.tres" id="r12"]
+[ext_resource type="Texture2D" uid="uid://bckhi8acy5v1r" path="res://Assets/env/floor.png" id="r13"]
+[ext_resource type="Texture2D" uid="uid://dn55ny1753fuy" path="res://Assets/env/bar.png" id="r14"]
+[ext_resource type="Texture2D" uid="uid://4sdonji4pson" path="res://Assets/env/side.png" id="r15"]
+[ext_resource type="Texture2D" uid="uid://dc6nqbb1duodo" path="res://Assets/stations/rug.png" id="r16"]
+[ext_resource type="Texture2D" uid="uid://muas1uuhid1" path="res://Assets/stations/crate_petalas.png" id="r17"]
+[ext_resource type="Texture2D" uid="uid://dkmn8klus88u8" path="res://Assets/stations/crate_folhas.png" id="r18"]
+[ext_resource type="Texture2D" uid="uid://b31ac0pr11sq0" path="res://Assets/stations/crate_sementes.png" id="r19"]
+[ext_resource type="Texture2D" uid="uid://bts620bsnbqr8" path="res://Assets/stations/crate_cogumelos.png" id="r20"]
+[ext_resource type="Texture2D" uid="uid://c3ik3kfclgdco" path="res://Assets/stations/crate_cristais.png" id="r21"]
+[ext_resource type="Texture2D" uid="uid://dyglmbcsc0hx7" path="res://Assets/stations/crate_penas.png" id="r22"]
+[ext_resource type="Texture2D" uid="uid://dokf0xtqx58u8" path="res://Assets/stations/chopping.png" id="r23"]
+[ext_resource type="Texture2D" uid="uid://c3lq25cxpwr13" path="res://Assets/stations/mortar.png" id="r24"]
+[ext_resource type="Texture2D" uid="uid://bpxjt2nn3b6nq" path="res://Assets/stations/stove.png" id="r25"]
+[ext_resource type="Texture2D" uid="uid://ddsbv8mjlppkp" path="res://Assets/stations/planter.png" id="r26"]
+[ext_resource type="Texture2D" uid="uid://8aypwr5a8o5q" path="res://Assets/stations/bench.png" id="r27"]
+[ext_resource type="Texture2D" uid="uid://d34sctxttixfb" path="res://Assets/stations/trash.png" id="r28"]
+[ext_resource type="Texture2D" uid="uid://ce8ucs8t2fncw" path="res://Assets/stations/cauldron.png" id="r29"]
+
+[node name="Main" type="Node2D" unique_id=1815193096]
+
+[node name="Background" type="ColorRect" parent="." unique_id=42280269]
+z_index = -30
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+color = Color(0.05, 0.03, 0.09, 1)
+
+[node name="Layout" type="Node2D" parent="." unique_id=804216416]
+z_index = -20
+
+[node name="Floor" type="TextureRect" parent="Layout" unique_id=1936335156]
+offset_top = 180.0
+offset_right = 1160.0
+offset_bottom = 830.0
+mouse_filter = 2
+texture = ExtResource("r13")
+expand_mode = 1
+stretch_mode = 1
+
+[node name="BarraPedidos" type="TextureRect" parent="Layout" unique_id=630191794]
+offset_right = 1160.0
+offset_bottom = 180.0
+mouse_filter = 2
+texture = ExtResource("r14")
+expand_mode = 1
+stretch_mode = 1
+
+[node name="RuaInferior" type="TextureRect" parent="Layout" unique_id=2040087242]
+offset_top = 830.0
+offset_right = 1160.0
+offset_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource("r14")
+expand_mode = 1
+stretch_mode = 1
+
+[node name="PaisagemDireita" type="TextureRect" parent="Layout" unique_id=2066486465]
+offset_left = 1160.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource("r15")
+expand_mode = 1
+stretch_mode = 1
+
+[node name="World" type="Node2D" parent="." unique_id=1221196300]
+y_sort_enabled = true
+position = Vector2(0, 180)
+
+[node name="Walls" parent="World" unique_id=1616389244 instance=ExtResource("r2")]
+
+[node name="Rug" type="Sprite2D" parent="World" unique_id=1778230222]
+z_index = -10
+position = Vector2(560, 470)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("r16")
+
+[node name="Torch1" type="Node2D" parent="World" unique_id=875657166]
+position = Vector2(958, 557)
+script = ExtResource("r11")
+
+[node name="Torch4" type="Node2D" parent="World" unique_id=549570677]
+position = Vector2(275, 557)
+script = ExtResource("r11")
+
+[node name="Torch2" type="Node2D" parent="World" unique_id=1439344385]
+position = Vector2(736, 78)
+script = ExtResource("r11")
+
+[node name="Torch3" type="Node2D" parent="World" unique_id=1614292455]
+position = Vector2(962, 78)
+script = ExtResource("r11")
+
+[node name="Player" parent="World" unique_id=1275707457 node_paths=PackedStringArray("coin_label") instance=ExtResource("r1")]
+position = Vector2(560, 470)
+coin_label = NodePath("../../UI/CoinLabel")
+
+[node name="CratePetalas" parent="World" unique_id=465959822 instance=ExtResource("r4")]
+position = Vector2(100, 90)
+sprite_texture = ExtResource("r17")
+
+[node name="CrateFolhas" parent="World" unique_id=642211522 instance=ExtResource("r4")]
+position = Vector2(100, 182)
+ingredient_name = "Folhas"
+sprite_texture = ExtResource("r18")
+
+[node name="CrateSementes" parent="World" unique_id=2055176056 instance=ExtResource("r4")]
+position = Vector2(100, 274)
+ingredient_name = "Semente de Ditamno"
+sprite_texture = ExtResource("r19")
+
+[node name="CrateCogumelos" parent="World" unique_id=503042822 instance=ExtResource("r4")]
+position = Vector2(100, 366)
+ingredient_name = "Cogumelo"
+sprite_texture = ExtResource("r20")
+
+[node name="CrateCristais" parent="World" unique_id=345267112 instance=ExtResource("r4")]
+position = Vector2(100, 458)
+ingredient_name = "Cristal de Gelo"
+sprite_texture = ExtResource("r21")
+
+[node name="CratePenas" parent="World" unique_id=1237073263 instance=ExtResource("r4")]
+position = Vector2(100, 550)
+ingredient_name = "Pena de Fênix"
+sprite_texture = ExtResource("r22")
+
+[node name="Chopping" parent="World" unique_id=1875555588 instance=ExtResource("r5")]
+position = Vector2(310, 110)
+sprite_texture = ExtResource("r23")
+item_offset = Vector2(-10, -18)
+bar_offset = Vector2(0, 68)
+
+[node name="Mortar" parent="World" unique_id=728389407 instance=ExtResource("r5")]
+position = Vector2(470, 110)
+kind = "grind"
+sprite_texture = ExtResource("r24")
+item_offset = Vector2(-4, -34)
+bar_offset = Vector2(0, 68)
+
+[node name="Stove" parent="World" unique_id=889929294 instance=ExtResource("r5")]
+position = Vector2(630, 110)
+kind = "cook"
+sprite_texture = ExtResource("r25")
+item_offset = Vector2(0, -52)
+bar_offset = Vector2(0, 72)
+
+[node name="Planter" parent="World" unique_id=2028706492 instance=ExtResource("r5")]
+position = Vector2(330, 330)
+kind = "grow"
+sprite_texture = ExtResource("r26")
+item_offset = Vector2(0, -18)
+bar_offset = Vector2(0, 68)
+
+[node name="Cauldron" parent="World" unique_id=1524578683 instance=ExtResource("r6")]
+position = Vector2(850, 110)
+sprite_texture = ExtResource("r29")
+
+[node name="Bench" parent="World" unique_id=1880059015 instance=ExtResource("r7")]
+position = Vector2(560, 330)
+sprite_texture = ExtResource("r27")
+
+[node name="Trash" parent="World" unique_id=1644226953 instance=ExtResource("r8")]
+position = Vector2(790, 330)
+sprite_texture = ExtResource("r28")
+
+[node name="Customers" type="Node2D" parent="World" unique_id=761665764]
+script = ExtResource("r10")
+
+[node name="UI" parent="." unique_id=1040894687 instance=ExtResource("r3")]
+
+[node name="GameManager" parent="." unique_id=1019913090 node_paths=PackedStringArray("timer_label", "result_panel", "result_stats", "result_stars", "result_level", "continue_button", "countdown_overlay", "countdown_title", "countdown_number", "countdown_subtitle", "pause_overlay", "pause_button", "player", "customer", "cauldron") instance=ExtResource("r9")]
+timer_label = NodePath("../UI/TimerLabel")
+result_panel = NodePath("../UI/ResultPanel")
+result_stats = NodePath("../UI/ResultPanel/ResultStats")
+result_stars = NodePath("../UI/ResultPanel/StarsLabel")
+result_level = NodePath("../UI/ResultPanel/ResultLevel")
+continue_button = NodePath("../UI/ResultPanel/ContinueButton")
+countdown_overlay = NodePath("../UI/CountdownOverlay")
+countdown_title = NodePath("../UI/CountdownOverlay/CountdownTitle")
+countdown_number = NodePath("../UI/CountdownOverlay/CountdownNumber")
+countdown_subtitle = NodePath("../UI/CountdownOverlay/CountdownSubtitle")
+pause_overlay = NodePath("../UI/PauseOverlay")
+pause_button = NodePath("../UI/PauseButton")
+player = NodePath("../World/Player")
+customer = NodePath("../World/Customers")
+cauldron = NodePath("../World/Cauldron")
+level_data = ExtResource("r12")

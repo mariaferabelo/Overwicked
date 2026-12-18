@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="LevelData" format=3 uid="uid://bwjnrphra5d4g"]
+
+[ext_resource type="Script" uid="uid://epjjg32v1ge7" path="res://scripts/data/level_data.gd" id="1_level_data"]
+[ext_resource type="Script" uid="uid://y5kax637pq7e" path="res://scripts/data/recipe_data.gd" id="2_recipe_data"]
+
+[sub_resource type="Resource" id="Recipe_amor"]
+script = ExtResource("2_recipe_data")
+
+[sub_resource type="Resource" id="Recipe_wig"]
+script = ExtResource("2_recipe_data")
+recipe_name = "Wiggenweld"
+reward = 14
+required_ingredients = Array[String](["Ditamno cultivado", "Folhas cozidas"])
+output_item = "Wiggenweld"
+mixing_time = 5.5
+
+[resource]
+script = ExtResource("1_level_data")
+duration = 150.0
+customer_patience = 42.0
+two_star_orders = 4
+three_star_orders = 6
+orders = Array[Dictionary]([{
+"name": "Poção do Amor",
+"reward": 10
+}, {
+"name": "Wiggenweld",
+"reward": 14
+}, {
+"easter_egg": "memoria_lily",
+"name": "Poção do Amor",
+"reward": 22,
+"special": true
+}])
+recipes = Array[ExtResource("2_recipe_data")]([SubResource("Recipe_amor"), SubResource("Recipe_wig")])
+next_level_path = "res://resources/levels/level_02.tres"
+spawn_interval = 6.0
+stations = Array[String](["CratePetalas", "CrateFolhas", "CrateSementes", "Chopping", "Stove", "Planter", "Cauldron", "Bench", "Trash"])
+tip = "Pétalas vão na Tábua, Folhas no Fogão. Junte tudo no Caldeirão!"

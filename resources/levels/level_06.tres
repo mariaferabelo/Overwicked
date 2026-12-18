@@ -1,0 +1,61 @@
+[gd_resource type="Resource" script_class="LevelData" format=3]
+
+[ext_resource type="Script" uid="uid://epjjg32v1ge7" path="res://scripts/data/level_data.gd" id="1_level_data"]
+[ext_resource type="Script" uid="uid://y5kax637pq7e" path="res://scripts/data/recipe_data.gd" id="2_recipe_data"]
+
+[sub_resource type="Resource" id="Recipe_calma"]
+script = ExtResource("2_recipe_data")
+recipe_name = "Poção da Calma"
+reward = 16
+required_ingredients = Array[String](["Pétalas picadas", "Ditamno cultivado"])
+output_item = "Poção da Calma"
+mixing_time = 5.0
+
+[sub_resource type="Resource" id="Recipe_gelado"]
+script = ExtResource("2_recipe_data")
+recipe_name = "Tônico Gelado"
+reward = 18
+required_ingredients = Array[String](["Pó de Gelo", "Folhas cozidas"])
+output_item = "Tônico Gelado"
+mixing_time = 5.0
+
+[sub_resource type="Resource" id="Recipe_verdade"]
+script = ExtResource("2_recipe_data")
+recipe_name = "Poção da Verdade"
+reward = 20
+required_ingredients = Array[String](["Cogumelo fatiado", "Pétalas picadas"])
+output_item = "Poção da Verdade"
+mixing_time = 5.5
+
+[sub_resource type="Resource" id="Recipe_igneo"]
+script = ExtResource("2_recipe_data")
+recipe_name = "Elixir Ígneo"
+reward = 24
+required_ingredients = Array[String](["Pena ardente", "Ditamno cultivado"])
+output_item = "Elixir Ígneo"
+mixing_time = 6.0
+
+[sub_resource type="Resource" id="Recipe_sorte"]
+script = ExtResource("2_recipe_data")
+recipe_name = "Elixir da Sorte"
+reward = 35
+required_ingredients = Array[String](["Pétalas picadas", "Pena ardente", "Pó de Gelo"])
+output_item = "Elixir da Sorte"
+mixing_time = 7.0
+
+[resource]
+script = ExtResource("1_level_data")
+level_number = 6
+duration = 200.0
+customer_patience = 27.0
+one_star_orders = 6
+two_star_orders = 9
+three_star_orders = 12
+orders = Array[Dictionary]([{"name": "Poção da Calma", "reward": 16}, {"name": "Tônico Gelado", "reward": 18}, {"name": "Poção da Verdade", "reward": 20}, {"name": "Elixir Ígneo", "reward": 24}, {"name": "Elixir Ígneo", "reward": 24}, {"name": "Elixir da Sorte", "reward": 35}, {"easter_egg": "memoria_fenix", "name": "Elixir da Sorte", "reward": 63, "special": true}])
+recipes = Array[ExtResource("2_recipe_data")]([SubResource("Recipe_calma"), SubResource("Recipe_gelado"), SubResource("Recipe_verdade"), SubResource("Recipe_igneo"), SubResource("Recipe_sorte")])
+next_level_path = ""
+max_customers = 3
+spawn_interval = 9.0
+burn_enabled = true
+stations = Array[String](["CratePetalas", "CrateFolhas", "CrateSementes", "Chopping", "Stove", "Planter", "Cauldron", "Bench", "Trash", "CrateCristais", "Mortar", "CrateCogumelos", "CratePenas"])
+tip = "Fase final! O Elixir da Sorte leva 3 ingredientes."

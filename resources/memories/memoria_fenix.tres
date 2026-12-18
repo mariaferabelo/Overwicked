@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="MemoryData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/memory_data.gd" id="1_memory"]
+
+[resource]
+script = ExtResource("1_memory")
+id = "memoria_fenix"
+title = "Uma Pena de Fênix"
+hint = "Pedido especial da Fase 6"
+music = "memoria_pad"
+finale = false
+frames = Array[Dictionary]([
+{"art": "shop", "tint": Color(1.0, 0.85, 0.35, 1), "text": "O elixir dourado borbulha. Dizem que traz sorte a quem sabe merecê-la.", "hold": 3.6, "zoom": [1.0, 1.12], "pan": [Vector2(0, 0), Vector2(0.5, 0.1)], "grade": Color(1.06, 0.98, 0.94, 1)},
+{"art": "tower", "phase": "calm", "trans": "flash", "text": "Noite alta, no topo da torre. O castelo dorme lá embaixo.", "hold": 3.4, "zoom": [1.0, 1.1], "pan": [Vector2(0.2, 0), Vector2(-0.2, 0)], "sfx": [[0.2, "mem_wind", -8]]},
+{"art": "tower", "phase": "phoenix", "trans": "cut", "text": "Uma chama cruza o céu: a fênix, símbolo de quem insiste em recomeçar.", "hold": 5.4, "zoom": [1.0, 1.18], "pan": [Vector2(-0.4, -0.1), Vector2(0.3, -0.1)], "sfx": [[0.8, "mem_fire", -4]]},
+{"art": "tower", "phase": "feather", "trans": "cut", "text": "Ela deixa cair uma pena dourada. Pequena, quente, cheia de sorte.", "hold": 5.6, "zoom": [1.1, 1.35], "pan": [Vector2(-0.2, -0.1), Vector2(-0.6, 0.2)], "sfx": [[1.0, "mem_shimmer", -5], [4.6, "mem_chime", -5]]},
+{"art": "tower", "phase": "promise", "trans": "cut", "text": "Ele a guarda junto ao peito e escolhe, mais uma vez, de que lado quer estar.", "hold": 5.2, "zoom": [1.2, 1.4], "pan": [Vector2(-0.6, 0.2), Vector2(-0.6, 0.25)], "grade": Color(1.06, 0.98, 0.94, 1), "sfx": [[0.5, "mem_card", -8]]},
+{"art": "shop", "tint": Color(1.0, 0.85, 0.35, 1), "text": "Quando tudo parece perdido, uma pequena chama de esperança ainda cruza o céu.", "hold": 4.6, "zoom": [1.1, 1.3], "pan": [Vector2(0.4, 0.1), Vector2(0.6, 0.0)], "grade": Color(1.06, 0.98, 0.94, 1)}
+])

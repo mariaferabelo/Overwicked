@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MemoryData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/memory_data.gd" id="1_memory"]
+
+[resource]
+script = ExtResource("1_memory")
+id = "memoria_final"
+title = "Sempre"
+hint = "Desfecho · conclua a Fase 6"
+music = "memoria_final"
+finale = true
+frames = Array[Dictionary]([
+{"art": "shop", "tint": Color(1.0, 0.8, 0.5, 1), "rain": true, "sign": "FECHADO", "jars_row": true, "text": "A última poção foi entregue. A loja, finalmente, fecha as portas.", "hold": 3.8, "zoom": [1.0, 1.12], "pan": [Vector2(0, 0), Vector2(0.3, 0.1)], "sfx": [[0.2, "mem_bell", -6], [0.8, "mem_wind", -12]]},
+{"art": "shop", "tint": Color(1.0, 0.8, 0.5, 1), "rain": true, "sign": "FECHADO", "jars_row": true, "jars_anim": true, "trans": "cut", "text": "Seis poções. Seis lembranças. Cada uma guardada num frasco, no fundo da prateleira.", "hold": 6.4, "zoom": [1.1, 1.35], "pan": [Vector2(-0.1, -0.4), Vector2(-0.1, -0.5)], "sfx": [[0.2, "mem_chime", -8], [1.1, "mem_chime", -8], [2.0, "mem_chime", -8], [2.9, "mem_chime", -8], [3.8, "mem_chime", -8], [4.7, "mem_card", -8]]},
+{"art": "montage", "trans": "flash", "text": "Um jardim. Um livro. Uma luz de prata. O gelo. A verdade. Uma chama de fênix.", "hold": 7.0, "zoom": [1.0, 1.08], "grade": Color(1.06, 0.98, 0.9, 1), "sfx": [[0.5, "mem_shimmer", -8], [1.5, "mem_shimmer", -8], [2.5, "mem_shimmer", -8], [3.5, "mem_shimmer", -8], [4.5, "mem_shimmer", -8], [5.5, "mem_shimmer", -8]]},
+{"art": "shop", "tint": Color(1.0, 0.8, 0.5, 1), "rain": true, "sign": "FECHADO", "jars": 6, "ghost": 1.0, "text": "E a corça de prata atravessa a loja, devagar, como quem vem buscar um velho amigo.", "hold": 6.2, "zoom": [1.0, 1.15], "pan": [Vector2(-0.3, 0), Vector2(0.4, 0.1)], "sfx": [[0.8, "mem_chime", -4], [3.0, "mem_shimmer", -6]]},
+{"art": "shop", "tint": Color(1.0, 0.8, 0.5, 1), "jars": 6, "dawn": 0.7, "door": true, "door_open": true, "sign": "FECHADO", "snape_x": 300, "trans": "flash", "text": "A porta se abre sozinha. Lá fora, o dia nasce sobre Hogsmeade.", "hold": 5.0, "zoom": [1.0, 1.2], "pan": [Vector2(0.2, 0), Vector2(0.7, 0.1)], "grade": Color(1.06, 0.98, 0.9, 1), "sfx": [[0.5, "mem_bell", -4], [1.2, "mem_open", -8]]},
+{"art": "shop", "tint": Color(1.0, 0.8, 0.5, 1), "jars": 6, "dawn": 1.0, "door": true, "door_open": true, "sign": "FECHADO", "sign_flip": true, "snape_x": 300, "trans": "cut", "text": "Algumas dores não se curam. Mas podem virar poções, e isso ele sabe fazer.", "hold": 5.6, "zoom": [1.1, 1.3], "pan": [Vector2(0.4, 0), Vector2(0.3, -0.4)], "grade": Color(1.06, 0.98, 0.9, 1), "sfx": [[2.0, "mem_page", -6], [2.7, "mem_chime", -5]]},
+{"art": "shop", "tint": Color(1.0, 0.8, 0.5, 1), "jars": 6, "dawn": 1.0, "door": true, "door_open": true, "sign": "ABERTO", "snape_x": 300, "trans": "cut", "text": "E o Professor de Poções vira a placa mais uma vez: ABERTO.", "hold": 5.4, "zoom": [1.0, 1.3], "pan": [Vector2(0.0, 0.0), Vector2(0.5, -0.2)], "grade": Color(1.06, 0.98, 0.9, 1), "sfx": [[0.6, "mem_card", -6]]}
+])

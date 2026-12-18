@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bnujayut11gxk"]
+
+[ext_resource type="Script" uid="uid://c3tg7ufvxxuad" path="res://scripts/player/player.gd" id="1"]
+[ext_resource type="Script" uid="uid://c0imjkb2bc5ri" path="res://scripts/interaction/interaction_area.gd" id="2"]
+[ext_resource type="Texture2D" uid="uid://b3k0h43ddxb8" path="res://Assets/chars/player.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://do2lvkta0f6pp" path="res://Assets/stations/spot.png" id="4"]
+
+[sub_resource type="RectangleShape2D" id="PlayerShape"]
+size = Vector2(38, 24)
+
+[sub_resource type="CircleShape2D" id="InteractionShape"]
+radius = 78.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1082879454]
+script = ExtResource("1")
+
+[node name="Shadow" type="Sprite2D" parent="." unique_id=510239126]
+modulate = Color(0, 0, 0, 0.5)
+position = Vector2(0, 2)
+scale = Vector2(0.55, 0.45)
+texture = ExtResource("4")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=2112171601]
+position = Vector2(0, -42)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("3")
+hframes = 4
+vframes = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=144402018]
+position = Vector2(0, -10)
+shape = SubResource("PlayerShape")
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=1767888334]
+script = ExtResource("2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=2047610662]
+position = Vector2(0, -20)
+shape = SubResource("InteractionShape")
+
+[node name="HeldItem" type="Node2D" parent="." unique_id=785155498]
+visible = false
+z_index = 10
+position = Vector2(0, -92)
+
+[node name="Icon" type="Sprite2D" parent="HeldItem" unique_id=1350488569]
+scale = Vector2(0.75, 0.75)
+
+[connection signal="body_entered" from="InteractionArea" to="InteractionArea" method="_on_body_entered"]
+[connection signal="body_exited" from="InteractionArea" to="InteractionArea" method="_on_body_exited"]

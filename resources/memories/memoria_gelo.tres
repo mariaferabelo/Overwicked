@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MemoryData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/memory_data.gd" id="1_memory"]
+
+[resource]
+script = ExtResource("1_memory")
+id = "memoria_gelo"
+title = "A Espada sob o Gelo"
+hint = "Pedido especial da Fase 4"
+music = "memoria_pad"
+finale = false
+frames = Array[Dictionary]([
+{"art": "shop", "tint": Color(0.6, 0.85, 1.0, 1), "silver": true, "text": "O caldeirão congela por um instante. O professor se lembra de uma noite de neve.", "hold": 3.6, "zoom": [1.0, 1.12], "pan": [Vector2(0, 0), Vector2(0.5, 0.1)], "grade": Color(0.92, 0.97, 1.08, 1), "sfx": [[0.3, "mem_wind", -8]]},
+{"art": "frost", "phase": "forest", "trans": "flash", "text": "Uma floresta coberta de neve. Nenhum som, só o vento.", "hold": 3.2, "zoom": [1.0, 1.08], "pan": [Vector2(-0.3, 0), Vector2(0.3, 0)], "grade": Color(0.92, 0.97, 1.08, 1), "sfx": [[0.2, "mem_wind", -6]]},
+{"art": "frost", "phase": "doe", "text": "Uma corça de prata atravessa a mata, guiando alguém que ainda não sabe que precisa de ajuda.", "hold": 5.0, "zoom": [1.1, 1.25], "pan": [Vector2(-0.6, 0.2), Vector2(0.1, 0.2)], "grade": Color(0.92, 0.97, 1.08, 1), "sfx": [[1.0, "mem_chime", -8]]},
+{"art": "frost", "phase": "pond", "text": "No fundo de um lago congelado, uma espada brilha, esperando por quem a mereça.", "hold": 5.0, "zoom": [1.0, 1.35], "pan": [Vector2(0.0, 0.1), Vector2(0.5, 0.4)], "grade": Color(0.92, 0.97, 1.08, 1), "sfx": [[0.5, "mem_shimmer", -6], [3.6, "mem_ice", -4]]},
+{"art": "frost", "phase": "watch", "trans": "cut", "text": "Entre as árvores, ele observa de longe. Ninguém pode saber que ele está ali.", "hold": 4.8, "zoom": [1.15, 1.35], "pan": [Vector2(-0.6, 0.2), Vector2(-0.45, 0.25)], "grade": Color(0.92, 0.97, 1.08, 1)},
+{"art": "frost", "phase": "leave", "trans": "cut", "text": "O gelo se parte. A espada é encontrada. E o homem de preto some na neve, sem esperar agradecimento.", "hold": 6.0, "zoom": [1.0, 1.2], "pan": [Vector2(0.3, 0.2), Vector2(-0.2, 0.1)], "grade": Color(0.92, 0.97, 1.08, 1), "sfx": [[0.4, "mem_ice", -3], [2.2, "mem_glass", -6]]},
+{"art": "shop", "tint": Color(0.6, 0.85, 1.0, 1), "text": "De volta à loja, ele serve uma poção gelada. Algumas bondades nunca precisam de testemunhas.", "hold": 4.6, "zoom": [1.1, 1.3], "pan": [Vector2(0.4, 0.1), Vector2(0.6, 0.0)], "grade": Color(0.92, 0.97, 1.08, 1)}
+])

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="MemoryData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/memory_data.gd" id="1_memory"]
+
+[resource]
+script = ExtResource("1_memory")
+id = "memoria_lily"
+title = "Um jardim, há muito tempo"
+hint = "Pedido especial da Fase 1"
+music = "memoria_pad"
+finale = false
+frames = Array[Dictionary]([
+{"art": "shop", "tint": Color(1, 0.55, 0.8, 1), "text": "O vapor do caldeirão sobe... e o mundo ao redor fica em silêncio.", "hold": 3.2, "zoom": [1.0, 1.14], "pan": [Vector2(0, 0), Vector2(0.5, 0.1)], "grade": Color(1.05, 0.96, 1.04, 1), "sfx": [[0.3, "mem_shimmer", -8]]},
+{"art": "garden", "trans": "flash", "text": "Uma lembrança. Um jardim de infância, onde tudo ainda era simples.", "hold": 3.2, "zoom": [1.0, 1.08], "pan": [Vector2(-0.3, 0), Vector2(0.3, 0)], "grade": Color(1.06, 0.98, 0.94, 1), "sfx": [[0.2, "mem_wind", -10]]},
+{"art": "garden", "boy": true, "boy_enter": true, "text": "Severus, ainda menino, espera sozinho debaixo da árvore.", "hold": 3.0, "zoom": [1.1, 1.4], "pan": [Vector2(-0.5, 0.3), Vector2(-0.7, 0.4)], "grade": Color(1.06, 0.98, 0.94, 1)},
+{"art": "garden", "boy": true, "lily": true, "trans": "cut", "text": "Uma menina de cabelos ruivos se aproxima, sorrindo como quem já o conhece.", "hold": 3.6, "zoom": [1.0, 1.18], "pan": [Vector2(0.1, 0.2), Vector2(-0.2, 0.3)], "grade": Color(1.06, 0.98, 0.94, 1), "sfx": [[2.6, "mem_chime", -8]]},
+{"art": "garden", "boy": true, "lily": true, "flower": true, "t0": 3.5, "trans": "cut", "text": "Na palma da mão dela, uma flor se abre. É a primeira magia que ele vê de perto.", "hold": 5.8, "zoom": [1.3, 1.6], "pan": [Vector2(-0.2, 0.4), Vector2(0.0, 0.45)], "grade": Color(1.06, 0.98, 0.94, 1), "sfx": [[0.6, "mem_shimmer", -6], [3.2, "mem_chime", -6]]},
+{"art": "shop", "tint": Color(1, 0.55, 0.8, 1), "text": "Por um instante, o professor quase sorri. Só por um instante.", "hold": 4.4, "zoom": [1.1, 1.3], "pan": [Vector2(0.4, 0.1), Vector2(0.6, 0.0)], "grade": Color(1.05, 0.96, 1.04, 1), "sfx": [[0.4, "mem_chime", -8]]}
+])

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="MemoryData" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/memory_data.gd" id="1_memory"]
+
+[resource]
+script = ExtResource("1_memory")
+id = "memoria_corca"
+title = "A Corça de Prata"
+hint = "Pedido especial da Fase 3"
+music = "memoria_pad"
+finale = false
+frames = Array[Dictionary]([
+{"art": "shop", "tint": Color(0.7, 0.85, 1.0, 1), "silver": true, "text": "A fumaça do caldeirão fica prateada, e o ar esfria de repente.", "hold": 3.4, "zoom": [1.0, 1.12], "pan": [Vector2(0, 0), Vector2(0.5, 0.1)], "grade": Color(0.92, 0.97, 1.08, 1), "sfx": [[0.3, "mem_wind", -10]]},
+{"art": "doe", "mode": "glow", "snape": true, "trans": "flash", "text": "Na ponta da varinha nasce uma luz. Ela vem da lembrança mais querida.", "hold": 3.6, "zoom": [1.0, 1.12], "pan": [Vector2(-0.3, 0), Vector2(0.1, 0)], "grade": Color(0.92, 0.97, 1.08, 1), "sfx": [[0.4, "mem_shimmer", -6]]},
+{"art": "doe", "mode": "appear", "snape": true, "trans": "cut", "text": "Uma corça de prata surge, silenciosa. A mesma forma que um dia foi dela.", "hold": 4.2, "zoom": [1.0, 1.2], "pan": [Vector2(-0.2, 0.1), Vector2(0.2, 0.1)], "grade": Color(0.92, 0.97, 1.08, 1), "sfx": [[0.4, "mem_chime", -4]]},
+{"art": "doe", "mode": "leave", "snape": true, "trans": "cut", "text": "Ela o observa por um instante... e segue para onde ele não pode ir.", "hold": 4.6, "zoom": [1.0, 1.18], "pan": [Vector2(0, 0), Vector2(0.5, 0.1)], "grade": Color(0.92, 0.97, 1.08, 1), "sfx": [[2.0, "mem_sparkle", -6]]},
+{"art": "shop", "tint": Color(0.7, 0.85, 1.0, 1), "silver": true, "text": "O professor abaixa a varinha. O silêncio, desta vez, não pesa tanto.", "hold": 4.2, "zoom": [1.1, 1.3], "pan": [Vector2(0.4, 0.1), Vector2(0.6, 0.0)], "grade": Color(0.92, 0.97, 1.08, 1)}
+])

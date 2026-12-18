@@ -1,0 +1,224 @@
+[gd_scene format=3 uid="uid://cx2swih6i746k"]
+
+[ext_resource type="Script" path="res://scenes/ui/game_ui.gd" id="1_hud"]
+
+[node name="UI" type="CanvasLayer"]
+script = ExtResource("1_hud")
+
+[node name="InteractionLabel" type="Label" parent="."]
+visible = false
+offset_left = 330.0
+offset_top = 765.0
+offset_right = 830.0
+offset_bottom = 815.0
+theme_override_font_sizes/font_size = 24
+text = "[E] INTERAGIR"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OrderPanel" type="Panel" parent="."]
+offset_left = 20.0
+offset_top = 8.0
+offset_right = 640.0
+offset_bottom = 176.0
+
+[node name="OrderLabel" type="Label" parent="OrderPanel"]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "PEDIDO"
+
+[node name="CoinLabel" type="Label" parent="."]
+visible = false
+offset_left = 1190.0
+offset_top = 28.0
+offset_right = 1410.0
+offset_bottom = 68.0
+text = "Galeões: 0"
+
+[node name="TimerLabel" type="Label" parent="."]
+visible = false
+offset_left = 1430.0
+offset_top = 28.0
+offset_right = 1660.0
+offset_bottom = 68.0
+text = "TEMPO: 90"
+
+[node name="ResultPanel" type="Panel" parent="."]
+visible = false
+process_mode = 2
+offset_left = 610.0
+offset_top = 210.0
+offset_right = 1310.0
+offset_bottom = 850.0
+
+[node name="ResultTitle" type="Label" parent="ResultPanel"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 26.0
+offset_right = 680.0
+offset_bottom = 100.0
+theme_override_colors/font_color = Color(1, 0.827, 0.353, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 56
+text = "FASE CONCLUÍDA!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResultLevel" type="Label" parent="ResultPanel"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 102.0
+offset_right = 680.0
+offset_bottom = 140.0
+theme_override_colors/font_color = Color(0.706, 0.651, 0.816, 1)
+theme_override_font_sizes/font_size = 26
+text = "FASE 1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResultStats" type="Label" parent="ResultPanel"]
+visible = false
+layout_mode = 0
+offset_left = 70.0
+offset_top = 160.0
+offset_right = 630.0
+offset_bottom = 360.0
+text = "Pedidos concluídos: 0\nPedidos perdidos: 0\nGaleões ganhos: 0\nPontuação: 0"
+
+[node name="StarsLabel" type="Label" parent="ResultPanel"]
+visible = false
+layout_mode = 0
+offset_left = 40.0
+offset_top = 370.0
+offset_right = 660.0
+offset_bottom = 450.0
+text = "☆☆☆"
+
+[node name="ContinueButton" type="Button" parent="ResultPanel"]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 540.0
+offset_right = 530.0
+offset_bottom = 610.0
+theme_override_font_sizes/font_size = 28
+text = "CONTINUAR"
+
+[node name="CountdownOverlay" type="ColorRect" parent="."]
+visible = false
+process_mode = 2
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+color = Color(0.035, 0.025, 0.055, 0.6)
+
+[node name="GlowPanel" type="Panel" parent="CountdownOverlay"]
+layout_mode = 0
+offset_left = 654.0
+offset_top = 310.0
+offset_right = 1266.0
+offset_bottom = 770.0
+
+[node name="CountdownTitle" type="Label" parent="CountdownOverlay"]
+layout_mode = 0
+offset_left = 684.0
+offset_top = 345.0
+offset_right = 1236.0
+offset_bottom = 395.0
+theme_override_colors/font_color = Color(0.95, 0.85, 0.65, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 34
+text = "PREPARE-SE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CountdownNumber" type="Label" parent="CountdownOverlay"]
+layout_mode = 0
+offset_left = 684.0
+offset_top = 385.0
+offset_right = 1236.0
+offset_bottom = 575.0
+pivot_offset = Vector2(276, 95)
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 16
+theme_override_font_sizes/font_size = 150
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CountdownSubtitle" type="Label" parent="CountdownOverlay"]
+layout_mode = 0
+offset_left = 674.0
+offset_top = 590.0
+offset_right = 1246.0
+offset_bottom = 700.0
+theme_override_colors/font_color = Color(0.82, 0.82, 0.88, 1)
+theme_override_font_sizes/font_size = 22
+text = "A loja vai abrir..."
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="PauseButton" type="Button" parent="."]
+process_mode = 3
+offset_left = 1770.0
+offset_top = 20.0
+offset_right = 1890.0
+offset_bottom = 82.0
+theme_override_font_sizes/font_size = 24
+text = "PAUSE"
+
+[node name="PauseOverlay" type="ColorRect" parent="."]
+visible = false
+process_mode = 2
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0.035, 0.025, 0.055, 0.5)
+
+[node name="PausePanel" type="Panel" parent="PauseOverlay"]
+layout_mode = 0
+offset_left = 710.0
+offset_top = 295.0
+offset_right = 1210.0
+offset_bottom = 785.0
+
+[node name="PauseTitle" type="Label" parent="PauseOverlay/PausePanel"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 28.0
+offset_right = 480.0
+offset_bottom = 98.0
+theme_override_colors/font_color = Color(1, 0.827, 0.353, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 52
+text = "PAUSADO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="PauseOverlay/PausePanel"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 130.0
+offset_right = 410.0
+offset_bottom = 205.0
+theme_override_font_sizes/font_size = 28
+text = "CONTINUAR"
+
+[node name="RestartButton" type="Button" parent="PauseOverlay/PausePanel"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 225.0
+offset_right = 410.0
+offset_bottom = 300.0
+theme_override_font_sizes/font_size = 28
+text = "REINICIAR FASE"
+
+[node name="MenuButton" type="Button" parent="PauseOverlay/PausePanel"]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 320.0
+offset_right = 410.0
+offset_bottom = 395.0
+theme_override_font_sizes/font_size = 28
+text = "MENU PRINCIPAL"

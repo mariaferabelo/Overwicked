@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dihtc3f0b5rtn"]
+
+[ext_resource type="Script" uid="uid://ccgaictlla0in" path="res://scenes/menu.gd" id="1_menu"]
+[ext_resource type="Texture2D" uid="uid://b74k0yo0w8hhn" path="res://Assets/fundo-overwicked.png" id="2_bg"]
+
+[node name="Menu" type="Control" unique_id=756689029]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="FundoOverwicked" type="TextureRect" parent="." unique_id=2050040945]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Button_jogar" type="Button" parent="." unique_id=1517996657]
+layout_mode = 0
+offset_left = 621.7
+offset_top = 478.3
+offset_right = 945.0
+offset_bottom = 568.3
+tooltip_text = "Começar a jogar"
+
+[node name="Button_sair" type="Button" parent="." unique_id=1374909249]
+layout_mode = 0
+offset_left = 966.7
+offset_top = 480.0
+offset_right = 1291.7
+offset_bottom = 575.0
+tooltip_text = "Fechar o jogo"
+
+[node name="Button_receitas" type="Button" parent="." unique_id=2040568344]
+layout_mode = 0
+offset_left = 270.0
+offset_top = 668.3
+offset_right = 445.0
+offset_bottom = 900.0
+tooltip_text = "Livro de receitas"
+
+[connection signal="pressed" from="Button_jogar" to="." method="_on_button_jogar_pressed"]
+[connection signal="pressed" from="Button_sair" to="." method="_on_button_sair_pressed"]
+[connection signal="pressed" from="Button_receitas" to="." method="_on_button_receitas_pressed"]
