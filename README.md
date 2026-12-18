@@ -2,10 +2,7 @@
 
 > Um jogo cooperativo-frenético de preparar poções, no estilo *Overcooked*, ambientado numa loja de poções mágica — com memórias escondidas que contam a história do Professor Snape.
 
-Projeto desenvolvido em **Godot 4** para a disciplina **Desenvolvimento de Jogos com Godot** (8º período).
-
-<!-- Coloque aqui um print ou GIF do jogo, ex.: -->
-<!-- ![Gameplay](docs/gameplay.gif) -->
+Projeto desenvolvido em **Godot 4** para a disciplina **Optativa - Desenvolvimento de Jogos com Godot**.
 
 ---
 
@@ -154,11 +151,11 @@ Documentação extra do desenvolvimento: [`JOGABILIDADE.md`](JOGABILIDADE.md), [
 ---
 
 ## 👥 Autoria
+- **Lucas Oliveira**
+- **Maria Fernanda Rabelo** — [@mariaferabelo](https://github.com/mariaferabelo)
+- **Matheus Anjos** — [@matheusAnjos-dev](https://github.com/matheusAnjos-dev)
 
-<!-- Preencha com os nomes do grupo -->
-- **Maria** — [@seu-usuario](https://github.com/seu-usuario)
-
-Disciplina: Desenvolvimento de Jogos com Godot — Faculdade.
+Disciplina: Optativa - Desenvolvimento de Jogos com Godot.
 
 ---
 
